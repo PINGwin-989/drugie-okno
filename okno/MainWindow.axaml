@@ -14,5 +14,6 @@
         <TextBox x:Name="WiadomoscInput" PlaceholderText="Twoja wiadomość..." Width="320" />
         <Button x:Name="PokazButton" Content="Pokaż wiadomość" HorizontalAlignment="Center" />
         <Slider x:Name="RozmiarSuwak" Minimum="12" Maximum="36" Value="18" Width="320" />
+        <CheckBox x:Name="WyroznijCheck" Content="Wyróżnij wynik" HorizontalAlignment="Center" />
     </StackPanel>
 </Window>
