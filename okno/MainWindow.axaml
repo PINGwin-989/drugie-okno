@@ -6,6 +6,7 @@
         x:Class="okno.MainWindow"
         Title="Drugie okno - Warsztat"
         Width="520"
-        Height="440">
+        Height="440"
+        WindowStartupLocation="CenterScreen">
     <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
 </Window>
