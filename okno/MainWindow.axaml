@@ -12,5 +12,6 @@
         <TextBlock Text="Warsztat" FontSize="28" HorizontalAlignment="Center" />
         <TextBlock Text="Wpisz własną wiadomość poniżej:" HorizontalAlignment="Center" />
         <TextBox x:Name="WiadomoscInput" PlaceholderText="Twoja wiadomość..." Width="320" />
+        <Button x:Name="PokazButton" Content="Pokaż wiadomość" HorizontalAlignment="Center" />
     </StackPanel>
 </Window>
