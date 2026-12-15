@@ -10,5 +10,6 @@
         WindowStartupLocation="CenterScreen">
     <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="14">
         <TextBlock Text="Warsztat" FontSize="28" HorizontalAlignment="Center" />
+        <TextBlock Text="Wpisz własną wiadomość poniżej:" HorizontalAlignment="Center" />
     </StackPanel>
 </Window>
