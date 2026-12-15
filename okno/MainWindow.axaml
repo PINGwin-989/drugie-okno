@@ -15,5 +15,12 @@
         <Button x:Name="PokazButton" Content="Pokaż wiadomość" HorizontalAlignment="Center" />
         <Slider x:Name="RozmiarSuwak" Minimum="12" Maximum="36" Value="18" Width="320" />
         <CheckBox x:Name="WyroznijCheck" Content="Wyróżnij wynik" HorizontalAlignment="Center" />
+        <Border Background="#F3F4F6" CornerRadius="8" Padding="12" Width="320">
+            <TextBlock x:Name="WynikText"
+                       Text="Tutaj pojawi się wiadomość"
+                       FontSize="18"
+                       HorizontalAlignment="Center"
+                       TextWrapping="Wrap" />
+        </Border>
     </StackPanel>
 </Window>
